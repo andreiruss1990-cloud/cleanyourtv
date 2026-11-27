@@ -15,9 +15,9 @@ switched on). Wireless debugging is off when the job is done: switch it on again
 - **Your apps:** hold OK on an app for Move (Left/Right, then OK), Remove from Home or App info. *All apps* in the
   settings row lists everything installed; OK adds an app to the dock or takes it off. The dock started with
   YouTube, YouTube Music, Kodi, Stremio, Spotify and Play Store.
-- **Settings menu:** one menu, a row across the top: Wi-Fi, Bluetooth, Display, Sound, Inputs, All apps, Apps,
-  Settings, Launcher settings. Up on the bare page or the remote's Settings button opens it on Home; Down or Back
-  closes it. Inside an app the Settings button does what that app does (`key_filter: false`, see below).
+- **Settings:** the remote's gear button opens Google TV's own settings panel everywhere (Home, apps, HDMI). Up on
+  the bare page opens the art settings row: Wi-Fi, Bluetooth, Display, Sound, Inputs, Art, All apps, Apps, Settings,
+  Launcher settings; Down or Back closes it.
 - **Power-on:** opens the PC's HDMI (HDMI 1) if the PC is on, otherwise Home (`power_on_home_always`, `power_on_input`).
   This needs the launcher's Home-button helper (Settings > Accessibility > Home button). Because key filtering is off
   (see Held volume), a button pressed to wake the TV does not cancel this: waking it with the YouTube button still
