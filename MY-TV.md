@@ -29,6 +29,8 @@ switched on). Wireless debugging is off when the job is done: switch it on again
   screen_off_timeout 900000`, `settings put secure sleep_timeout 900000` and `settings put secure attentive_timeout
   14400000`. The art screensaver can come back with `settings put secure screensaver_components
   com.gathin.tvhome/.ArtDream` and `settings put secure screensaver_enabled 1`.
+- **System sounds:** off (no click when moving through menus). Undo: `adb -s <tv> shell settings put system
+  sound_effects_enabled 1`, or Settings → Display and sound → System sounds.
 - **Private DNS:** `dns.adguard-dns.com`, set during the first debloat. It does not block YouTube ads. To undo it:
   `adb -s <tv> shell settings put global private_dns_mode opportunistic`.
 - **Settings button on HDMI:** opens Google TV's own panel (picture, sound, Game mode). That panel belongs to the
