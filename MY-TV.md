@@ -31,7 +31,10 @@ switched on). Wireless debugging is off when the job is done: switch it on again
   com.gathin.tvhome/.ArtDream` and `settings put secure screensaver_enabled 1`.
 - **Private DNS:** `dns.adguard-dns.com`, set during the first debloat. It does not block YouTube ads. To undo it:
   `adb -s <tv> shell settings put global private_dns_mode opportunistic`.
-- **Debloat:** 31 packages are disabled (none uninstalled). They are listed in `tools/restore-mine.sh`. Projectivy
+- **Settings button on HDMI:** opens Google TV's own panel (picture, sound, Game mode). That panel belongs to the
+  Google TV launcher, so it is enabled again; the theme's `stock_home_redirect` sends its home screen back to this
+  launcher whenever it comes up (if it is already on screen, open any app and Home works again).
+- **Debloat:** 30 packages are disabled (none uninstalled); the Google TV launcher was re-enabled for the panel above. They are listed in `tools/restore-mine.sh`. Projectivy
   Launcher was uninstalled on request; reinstall it from the Play Store if wanted.
 
 ## Re-enable an app
